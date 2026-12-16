@@ -35,3 +35,35 @@ header {
   pointer-events: none;
   text-shadow: 0 1px 12px rgba(0, 0, 0, 0.55);
 }
+
+header p:first-child {
+    margin: 0;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-style: italic;
+    letter-spacing: -0.03em;
+    line-height: 1;
+}
+
+header p:last-child {
+    margin: 0.35rem 0 0;
+    font-family: "Avenir Next Condensed", "Arial Narrow", sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(232, 224, 210, 0.72);
+}
+
+#fail {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 2rem;
+  text-align: center;
+  background: #07090c;
+}
+
+#fail[hidden] {
+  display: none;
+}
