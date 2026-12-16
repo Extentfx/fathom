@@ -2,7 +2,7 @@
 // and change placeholder 
 import vertSrc from "./pool.vert?raw";
 import fragSrc from "./pool.frag?raw";
-import ".style.css";
+import "./style.css";
 
 const canvas = document.querySelector("#pool");
 const fail = document.querySelector("#fail");
@@ -44,7 +44,7 @@ function start(canvas, gl, fail) {
         frag = compile(gl, gl.FRAGMENT_SHADER, fragSrc);
     } catch (e) {
         fail.hidden = false;
-        fail.textContent = error instanceof Error ? e.message : "the shader has failed us for the last time";   
+        fail.textContent = e instanceof Error ? e.message : "the shader has failed us for the last time";
         return;
     }
     if (!vert || !frag) {

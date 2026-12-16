@@ -1,5 +1,3 @@
-// ai was used (entirely) for this file
-
 #version 300 es
 precision highp float;
 
