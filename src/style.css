@@ -38,6 +38,7 @@ header {
 
 header p:first-child {
     margin: 0;
+    font-family: "Instrument Serif", serif;
     font-size: clamp(1.6rem, 3vw, 2.2rem);
     font-style: italic;
     letter-spacing: -0.03em;
